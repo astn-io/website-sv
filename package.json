@@ -23,6 +23,7 @@
 		"@fontsource-variable/nunito-sans": "^5.3.1",
 		"@internationalized/date": "^3.12.0",
 		"@sveltejs/adapter-auto": "^8.0.1",
+		"@sveltejs/enhanced-img": "^1.0.1",
 		"@sveltejs/kit": "^3.2.0",
 		"@sveltejs/vite-plugin-svelte": "^7.3.1",
 		"@tabler/icons-svelte": "^3.60.0",
