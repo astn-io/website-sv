@@ -3,6 +3,7 @@
 	import type { LayoutProps } from './$types';
 	import '../app.css';
 	import SiteNav from '#lib/components/common/SiteNav.svelte';
+	import { ModeWatcher } from 'mode-watcher';
 
 	let { children }: LayoutProps = $props();
 </script>
@@ -11,5 +12,8 @@
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
-<SiteNav/>
-{@render children()}
+<ModeWatcher />
+<SiteNav />
+<main>
+	{@render children()}
+</main>

@@ -3,6 +3,7 @@
 	import * as NavigationMenu from '#lib/components/ui/navigation-menu/index.js';
 	import { navigationMenuTriggerStyle } from '#lib/components/ui/navigation-menu/navigation-menu-trigger.svelte';
 	import { about, projects, writing } from '#lib/data/internalLinks.ts';
+	import ModeToggle from './ModeToggle.svelte';
 
 	// eslint-disable-next-line @typescript-eslint/no-unsafe-assignment, @typescript-eslint/no-unsafe-call
 	const homeLinkClass = navigationMenuTriggerStyle();
@@ -85,5 +86,6 @@
 				</NavigationMenu.Item>
 			</NavigationMenu.List>
 		</NavigationMenu.Root>
+		<ModeToggle />
 	</div>
 </header>
