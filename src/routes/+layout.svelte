@@ -4,12 +4,14 @@
 	import '../app.css';
 	import SiteNav from '#lib/components/common/SiteNav.svelte';
 	import { ModeWatcher } from 'mode-watcher';
+	import { slogan, firstName, lastName } from '#lib/data/personalBranding.ts';
 
 	let { children }: LayoutProps = $props();
 </script>
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	<title>{firstName} {lastName} &ndash; {slogan}</title>
 </svelte:head>
 
 <ModeWatcher />
