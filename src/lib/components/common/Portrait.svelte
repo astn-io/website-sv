@@ -1,8 +1,10 @@
 <script>
-    import portrait from '#lib/assets/portrait.jpg?enhanced'
+	import portrait from '#lib/assets/portrait.jpg?enhanced';
 </script>
 
-<div class="w-100 h-125 flex items-center justify-center border-2 border-accent overflow-hidden">
+<div
+	class="w-100 h-125 flex items-center justify-center border-2 border-accent overflow-hidden rounded-2xl"
+>
 	<enhanced:img
 		src={portrait}
 		alt="Austin Hagel"
