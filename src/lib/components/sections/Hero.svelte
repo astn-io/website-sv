@@ -7,19 +7,21 @@
 	import { SiBluesky, SiForgejo, SiGithub, SiMastodon, SiX } from '@icons-pack/svelte-simple-icons';
 </script>
 
-<section class="h-dvh w-full max-w-5xl flex flex-col gap-10 items-center justify-between">
-	<div class="flex flex-row items-center justify-between w-full mt-auto my-auto">
-		<div>
-			<h1 class="text-7xl font-bold uppercase">
+<section class="h-dvh w-full max-w-5xl flex flex-col gap-5 md:gap-10 items-center justify-between pt-10">
+	<div
+		class="flex flex-col-reverse md:flex-row items-center justify-between w-full mt-auto my-auto"
+	>
+		<div class="flex flex-col md:items-start items-center">
+			<h1 class="md:mt-0 mt-5 text-4xl md:text-7xl font-bold uppercase">
 				<span>{firstName}</span>
 				<span class="text-indigo-700 dark:text-indigo-500">{lastName}</span>
 			</h1>
-			<p class="text-3xl font-medium text-muted-foreground">
+			<p class="text-xl md:text-3xl font-medium text-muted-foreground">
 				<i>
 					{slogan}
 				</i>
 			</p>
-			<hr class="my-5 max-w-md" />
+			<hr class="w-full my-3 md:my-5 max-w-md" />
 			<p class="max-w-md text-muted-foreground">
 				{summary}
 			</p>
