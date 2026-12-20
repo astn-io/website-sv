@@ -14,6 +14,6 @@
 
 <ModeWatcher />
 <SiteNav />
-<main>
+<main class="flex flex-col items-center justify-center w-full min-h-dvh">
 	{@render children()}
 </main>
