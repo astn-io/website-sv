@@ -38,7 +38,7 @@
 <header class="w-full max-w-none px-5 py-2 bg-sidebar fixed top-0">
 	<div class="max-w-6xl flex flex-row mx-auto align-middle">
 		<Logo />
-		<NavigationMenu.Root class="mr-auto">
+		<NavigationMenu.Root class="mr-auto md:flex hidden">
 			<NavigationMenu.List>
 				<NavigationMenu.Item>
 					<NavigationMenu.Link href="/" class={homeLinkClass}>Home</NavigationMenu.Link>
@@ -88,6 +88,6 @@
 				</NavigationMenu.Item>
 			</NavigationMenu.List>
 		</NavigationMenu.Root>
-		<ModeToggle />
+		<ModeToggle class='hidden md:flex' />
 	</div>
 </header>
