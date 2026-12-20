@@ -4,6 +4,7 @@
 	import { navigationMenuTriggerStyle } from '#lib/components/ui/navigation-menu/navigation-menu-trigger.svelte';
 	import { about, projects, writing } from '#lib/data/internalLinks.ts';
 	import ModeToggle from './ModeToggle.svelte';
+	import Logo from './Logo.svelte';
 
 	// eslint-disable-next-line @typescript-eslint/no-unsafe-assignment, @typescript-eslint/no-unsafe-call
 	const homeLinkClass = navigationMenuTriggerStyle();
@@ -35,8 +36,9 @@
 {/snippet}
 
 <header class="w-full max-w-none px-5 py-2 bg-sidebar fixed top-0">
-	<div class="max-w-6xl flex flex-row mx-auto align-middle justify-between">
-		<NavigationMenu.Root>
+	<div class="max-w-6xl flex flex-row mx-auto align-middle">
+		<Logo />
+		<NavigationMenu.Root class="mr-auto">
 			<NavigationMenu.List>
 				<NavigationMenu.Item>
 					<NavigationMenu.Link href="/" class={homeLinkClass}>Home</NavigationMenu.Link>
