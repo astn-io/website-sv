@@ -14,7 +14,11 @@
 				<span>{firstName}</span>
 				<span class="text-indigo-700 dark:text-indigo-500">{lastName}</span>
 			</h1>
-			<p class="text-3xl font-light">{slogan}</p>
+			<p class="text-3xl font-medium text-muted-foreground">
+				<i>
+					{slogan}
+				</i>
+			</p>
 			<hr class="my-5 max-w-md" />
 			<p class="max-w-md text-muted-foreground">
 				{summary}
