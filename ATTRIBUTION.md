@@ -6,4 +6,4 @@ Credits and sources.
 
 **[Hero Portrait](./src/lib/assets/portrait.jpg)**
 
-Photo by Keith Bond: https://www.pexels.com/photo/a-mannequin-wearing-white-shirt-on-a-black-background-4575875/
+Photo by Ali Bensoula: https://www.pexels.com/photo/fashion-mannequin-in-stylish-winter-outfit-29769169/

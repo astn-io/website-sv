@@ -55,9 +55,9 @@
 	</li>
 {/snippet}
 
-<header class="w-full max-w-none px-5 py-2 bg-sidebar fixed top-0">
+<header class="w-full max-w-none px-5 py-2 bg-transparent fixed top-0">
 	<div class="max-w-6xl flex flex-row mx-auto align-middle">
-		<Logo />
+		<Logo class="-ml-2" />
 		<NavigationMenu.Root class="mr-auto md:flex hidden">
 			<NavigationMenu.List>
 				<NavigationMenu.Item>
@@ -108,11 +108,11 @@
 				</NavigationMenu.Item>
 			</NavigationMenu.List>
 		</NavigationMenu.Root>
-		<ModeToggle class="hidden md:flex" />
+		<ModeToggle class="hidden md:flex my-auto" />
 		<div class="md:hidden ml-auto">
 			<Sheet.Root>
 				<Sheet.Trigger class={`ml-auto ${buttonVariants({ variant: 'ghost', size: 'icon' })}`}>
-					<Menu2 class="size-5" />
+					<Menu2 class="size-5 -mr-2" />
 				</Sheet.Trigger>
 				<Sheet.Content side="right">
 					<Sheet.Header>

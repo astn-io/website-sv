@@ -2,11 +2,14 @@
 	import { resolve } from '$app/paths';
 	import logoDark from '#lib/assets/logo-dark.svg?enhanced';
 	import logoLight from '#lib/assets/logo-light.svg?enhanced';
+
+	const { class: className = '', ...rest } = $props();
 </script>
 
 <a
 	href={resolve('/')}
-	class="h-10 w-10 flex items-center justify-center p-2 outline-2 rounded-full outline-transparent bg-transparent hover:outline-indigo-500 hover:bg-neutral-200 dark:hover:bg-neutral-700 transition-outline-color transition-bg duration-150 ease-out"
+	class={`${className} h-10 w-10 flex items-center justify-center p-2 outline-2 rounded-full outline-transparent bg-transparent hover:outline-indigo-500 hover:bg-neutral-200 dark:hover:bg-neutral-700 transition-outline-color transition-bg duration-150 ease-out`}
+	{...rest}
 >
 	<enhanced:img src={logoDark} alt="Austin Hagel" class="hidden dark:flex" />
 	<enhanced:img src={logoLight} alt="Austin Hagel" class="flex dark:hidden" />
