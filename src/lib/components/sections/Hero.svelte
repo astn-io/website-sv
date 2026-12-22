@@ -17,7 +17,7 @@
 		<div class="flex flex-col md:items-start items-center">
 			<h1 class="md:mt-0 mt-5 text-4xl md:text-7xl font-black uppercase tracking-tight">
 				<span>{firstName}</span>
-				<span class="text-indigo-700 dark:text-indigo-600">{lastName}</span>
+				<span class="text-indigo-800 dark:text-indigo-500">{lastName}</span>
 			</h1>
 			<p class="text-2xl md:text-3xl font-light text-muted-foreground">
 				{slogan}
