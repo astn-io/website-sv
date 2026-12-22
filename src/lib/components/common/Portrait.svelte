@@ -3,7 +3,7 @@
 </script>
 
 <div
-	class="w-50 h-50 md:w-100 md:h-125 flex items-center justify-center border-2 border-accent overflow-hidden rounded-full md:rounded-2xl object-top"
+	class="w-45 h-45 md:w-115 md:h-140 flex items-center justify-center border-2 border-accent overflow-hidden rounded-full md:rounded-2xl object-top"
 >
 	<enhanced:img
 		src={portrait}
