@@ -8,7 +8,7 @@
 
 <a
 	href={resolve('/')}
-	class={`${className} h-10 w-10 flex items-center justify-center p-2 outline-2 rounded-full outline-transparent bg-transparent hover:outline-indigo-500 hover:bg-neutral-200 dark:hover:bg-neutral-700 transition-outline-color transition-bg duration-150 ease-out`}
+	class={`${className} h-10 w-10 flex items-center justify-center p-2 outline-2 rounded-full outline-transparent bg-transparent hover:outline-indigo-500 hover:bg-neutral-100 dark:hover:bg-neutral-900 transition-outline-color transition-bg duration-150 ease-out`}
 	{...rest}
 >
 	<enhanced:img src={logoDark} alt="Austin Hagel" class="hidden dark:flex" />
