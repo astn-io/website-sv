@@ -5,6 +5,7 @@
 	import SiteNav from '#lib/components/common/SiteNav.svelte';
 	import { ModeWatcher } from 'mode-watcher';
 	import { slogan, firstName, lastName } from '#lib/data/personalBranding.ts';
+	import Footer from '#lib/components/common/Footer.svelte';
 
 	let { children }: LayoutProps = $props();
 </script>
@@ -19,3 +20,4 @@
 <main class="flex flex-col items-center justify-center w-full min-h-dvh px-5">
 	{@render children()}
 </main>
+<Footer />

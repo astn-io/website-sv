@@ -19,7 +19,7 @@
 				<span>{firstName}</span>
 				<span class="text-indigo-800 dark:text-indigo-500">{lastName}</span>
 			</h1>
-			<p class="text-2xl md:text-3xl font-light text-muted-foreground">
+			<p class="text-2xl md:text-3xl font-light text-muted-foreground font-heading">
 				{slogan}
 			</p>
 			<hr class="w-full my-3 md:my-5" />
