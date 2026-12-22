@@ -9,7 +9,7 @@
 </script>
 
 <section
-	class="h-dvh w-full max-w-6xl flex flex-col gap-5 md:gap-10 items-center justify-between pt-10"
+	class="h-dvh w-full max-w-6xl flex flex-col gap-5 md:gap-10 items-center justify-between pt-10 px-5"
 >
 	<div
 		class="flex flex-col-reverse md:flex-row items-center justify-between w-full mt-auto my-auto"

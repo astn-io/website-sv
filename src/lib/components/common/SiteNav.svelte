@@ -55,7 +55,7 @@
 	</li>
 {/snippet}
 
-<header class="w-full max-w-none px-5 py-2 bg-transparent fixed top-0">
+<header class="w-full max-w-none px-5 py-2 bg-transparent fixed top-0 z-50">
 	<div class="max-w-6xl flex flex-row mx-auto align-middle">
 		<Logo class="-ml-2" />
 		<NavigationMenu.Root class="mr-auto md:flex hidden">
