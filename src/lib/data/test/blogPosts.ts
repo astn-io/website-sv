@@ -1,0 +1,22 @@
+import { type BlogPost } from '#lib/types/blogPost.ts';
+
+export const posts: BlogPost[] = [
+	{
+		slug: 'hello-world',
+		title: 'Hello World',
+		description: 'First post',
+		publishedAt: '2026-12-01',
+		draft: false,
+		tags: ['meta', 'test', 'example'],
+		body: `## Intro\n\nSome **markdown** here.`
+	},
+	{
+		slug: 'making-a-blog-in-sveltekit',
+		title: 'Making a Blog in Sveltekit',
+		description: 'This is my experience in creating a blog using the popular Sveltekit framework.',
+		publishedAt: '2026-12-17',
+		draft: false,
+		tags: ['sveltekit', 'framework', 'web', 'example'],
+		body: `## Intro\n\nSome **markdown** here.`
+	}
+];
