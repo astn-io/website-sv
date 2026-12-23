@@ -1,10 +1,14 @@
 <script lang="ts">
+	import type { PageProps } from './$types';
 	import { firstName, lastName } from '#lib/data/personalBranding.ts';
 	import { writing } from '#lib/data/internalLinks.ts';
 	import { type Icon } from '@tabler/icons-svelte';
+	import { resolve } from '$app/paths';
 
 	const blogIcon: Icon = writing.filter((item) => item.title.toLowerCase() === 'blog')[0].icon!;
 	const blogDesc = writing.filter((item) => item.title.toLowerCase() === 'blog')[0].description;
+
+	let { data }: PageProps = $props();
 </script>
 
 <svelte:head>
@@ -25,16 +29,12 @@
 	</div>
 </section>
 
-<section>
+<section class="my-auto">
 	<ul>
-		<li>
-			<a href="#">Blog Post 1</a>
-		</li>
-		<li>
-			<a href="#">Blog Post 2</a>
-		</li>
-		<li>
-			<a href="#">Blog Post 3</a>
-		</li>
+		{#each data.post as post (post.title)}
+			<li>
+				<a href={resolve(`blog/${post.slug}`)}>{post.title}</a>
+			</li>
+		{/each}
 	</ul>
 </section>
