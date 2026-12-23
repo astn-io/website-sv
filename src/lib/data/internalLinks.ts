@@ -6,6 +6,7 @@ import {
 	IconBriefcase,
 	IconCode,
 	IconCube,
+	IconInfinity2,
 	IconMessageDots,
 	IconNews,
 	IconRefresh,
@@ -67,6 +68,12 @@ export const writing: InternalLinkGroup = [
 		href: '/notes',
 		description: 'Short and simple thoughts and notes',
 		icon: IconMessageDots
+	},
+	{
+		title: 'View All Writing',
+		href: '/writing',
+		description: 'View all writing collections',
+		icon: IconInfinity2
 	}
 ];
 
@@ -94,5 +101,11 @@ export const projects: InternalLinkGroup = [
 		href: '/projects/3d-art',
 		description: '3D modeling and animation',
 		icon: IconCube
+	},
+	{
+		title: 'View All Projects',
+		href: '/projects',
+		description: 'View all project collections',
+		icon: IconInfinity2
 	}
 ];
