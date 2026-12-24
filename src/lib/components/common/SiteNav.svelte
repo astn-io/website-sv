@@ -94,7 +94,7 @@
 				<NavigationMenu.Item>
 					<NavigationMenu.Trigger>Projects</NavigationMenu.Trigger>
 					<NavigationMenu.Content>
-						<ul class="grid w-100">
+						<ul class="grid w-100 gap-2 md:w-125 md:grid-cols-2 lg:w-150">
 							{#each projects as project (project.title)}
 								{@render ListItem({
 									href: project.href,
