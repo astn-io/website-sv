@@ -5,6 +5,7 @@
 	import { type Icon } from '@tabler/icons-svelte';
 	import { resolve } from '$app/paths';
 	import coverImage from '#lib/assets/images/writing-blog-cover.jpg?enahnced';
+	import PostCard from '#lib/components/common/PostCard.svelte';
 
 	const blogIcon: Icon = writing.filter((item) => item.title.toLowerCase() === 'blog')[0].icon!;
 	const blogDesc = writing.filter((item) => item.title.toLowerCase() === 'blog')[0].description;
@@ -27,7 +28,7 @@
 		alt=""
 	/>
 	<div class="content-[''] absolute w-full h-full left-0 top-0 bg-background -z-5 opacity-80"></div>
-	<div class="max-w-6xl w-full mx-auto">
+	<div class="max-w-6xl w-full mx-auto  px-5">
 		<div class="flex flex-row items-center">
 			<h1 class="text-8xl font-black">Blog</h1>
 		</div>
@@ -35,11 +36,11 @@
 	</div>
 </section>
 
-<section class="my-auto">
-	<ul>
+<section class="my-auto w-full max-w-6xl px-5">
+	<ul class="flex flex-col gap-5 w-full my-10">
 		{#each data.post as post (post.title)}
 			<li>
-				<a href={resolve(`blog/${post.slug}`)}>{post.title}</a>
+				<PostCard title={post.title} description={post.description} slug={post.slug} />
 			</li>
 		{/each}
 	</ul>
