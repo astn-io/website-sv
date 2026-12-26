@@ -3,7 +3,6 @@
 	import { firstName, lastName } from '#lib/data/personalBranding.ts';
 	import { writing } from '#lib/data/internalLinks.ts';
 	import { type Icon } from '@tabler/icons-svelte';
-	import { resolve } from '$app/paths';
 	import coverImage from '#lib/assets/images/writing-blog-cover.jpg?enahnced';
 	import PostCard from '#lib/components/common/PostCard.svelte';
 
@@ -28,7 +27,7 @@
 		alt=""
 	/>
 	<div class="content-[''] absolute w-full h-full left-0 top-0 bg-background -z-5 opacity-80"></div>
-	<div class="max-w-6xl w-full mx-auto  px-5">
+	<div class="max-w-6xl w-full mx-auto px-5">
 		<div class="flex flex-row items-center">
 			<h1 class="text-8xl font-black">Blog</h1>
 		</div>
@@ -37,9 +36,9 @@
 </section>
 
 <section class="my-auto w-full max-w-6xl px-5">
-	<ul class="flex flex-col gap-5 w-full my-10">
+	<ul class="w-full my-10 grid grid-cols-2 gap-5">
 		{#each data.post as post (post.title)}
-			<li>
+			<li class="grid auto-rows-auto">
 				<PostCard title={post.title} description={post.description} slug={post.slug} />
 			</li>
 		{/each}
