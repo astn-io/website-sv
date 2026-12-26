@@ -29,22 +29,14 @@
 			/>
 		{/if}
 		<Card.Header>
-			<div class="flex items-center gap-3 mb-2">
-				<Badge
-					variant="secondary"
-					class="bg-indigo-200 text-indigo-500 dark:bg-indigo-800 dark:text-indigo-200"
-				>
-					[PH] Post Category
-				</Badge>
-				<div class="flex items-center gap-1 mt-0.75 -ml-0.5 text-muted-foreground text-xs">
-					<IconHourglass class="size-4" />
-					<p>25 min</p>
-				</div>
-			</div>
-			<Card.Title class="flex justify-between items-center">
-				<p class="text-xl font-semibold truncate">
+			<Card.Title class="flex flex-col justify-between items-start">
+				<p class="text-xl font-semibold truncate mb-1">
 					{title}
 				</p>
+				<div class="flex items-center gap-1 -ml-0.5 text-muted-foreground text-xs">
+					<IconCalendar class="size-5" />
+					<p>January 1st, 2027</p>
+				</div>
 			</Card.Title>
 
 			<Card.Description class="truncate text-accent-foreground mt-2">
@@ -52,10 +44,16 @@
 			</Card.Description>
 		</Card.Header>
 
-		<Card.Content>
+		<Card.Content class="flex justify-between">
+			<Badge
+				variant="secondary"
+				class="bg-indigo-200 text-indigo-500 dark:bg-indigo-800 dark:text-indigo-200"
+			>
+				[PH] Post Category
+			</Badge>
 			<div class="flex items-center gap-1 mt-0.75 -ml-0.5 text-muted-foreground text-xs">
-				<IconCalendar />
-				<p>January 1st, 2027</p>
+				<IconHourglass class="size-4" />
+				<p>25 minute read</p>
 			</div>
 		</Card.Content>
 	</Card.Root>
