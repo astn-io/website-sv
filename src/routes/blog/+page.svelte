@@ -36,10 +36,10 @@
 </section>
 
 <section class="my-auto w-full max-w-6xl px-5">
-	<ul class="w-full my-10 grid grid-cols-2 gap-5">
+	<ul class="w-full my-10 grid grid-cols-1 md:grid-cols-2 gap-5">
 		{#each data.post as post (post.title)}
 			<li class="grid auto-rows-auto">
-				<PostCard title={post.title} description={post.description} slug={post.slug} />
+				<PostCard {post} />
 			</li>
 		{/each}
 	</ul>

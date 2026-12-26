@@ -1,4 +1,5 @@
 import { type BlogPost } from '#lib/types/blogPost.ts';
+import blog1Cover from '#lib/data/test/assets/blog-example-cover-1.jpg?enhanced'
 
 export const posts: BlogPost[] = [
 	{
@@ -8,7 +9,9 @@ export const posts: BlogPost[] = [
 		publishedAt: '2026-12-01',
 		draft: false,
 		tags: ['meta', 'test', 'example'],
-		body: `## Intro\n\nSome **markdown** here.`
+		body: `## Intro\n\nSome **markdown** here.`,
+		cover: blog1Cover,
+		coverAlt: ''
 	},
 	{
 		slug: 'making-a-blog-in-sveltekit',

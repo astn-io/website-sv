@@ -1,3 +1,5 @@
+import type { Picture } from "@sveltejs/enhanced-img";
+
 export type BlogPost = {
 	slug?: string;
 	title: string;
@@ -7,7 +9,8 @@ export type BlogPost = {
 	draft: boolean;
 	featured?: boolean | undefined;
 	archived?: boolean | undefined;
-	cover?: string | undefined;
+	cover?: Picture | undefined;
+	coverAlt?: string | undefined;
 	author?: string | undefined;
 	topic?: string | undefined;
 	category?: string | undefined;

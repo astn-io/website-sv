@@ -3,35 +3,35 @@
 	import { IconCalendar, IconHourglass } from '@tabler/icons-svelte';
 	import { Badge } from '../ui/badge/index.ts';
 	import * as Card from '../ui/card/index.ts';
+	import type { BlogPost } from '#lib/types/blogPost.ts';
 
 	type Props = {
-		title: string;
-		description: string | undefined;
-		slug: string | undefined;
-		cover?: any;
-		coverAlt?: string;
+		post: BlogPost;
 	};
 
-	const { title, description, slug, cover, coverAlt }: Props = $props();
+	const { post }: Props = $props();
 </script>
 
 <a
-	href={resolve(`blog/${slug}`)}
+	href={resolve(`blog/${post.slug}`)}
 	class="relative transform-gpu hover:-translate-y-1.5 hover:scale-101 transition-transform duration-150 ease-out"
 >
-	<Card.Root class="bg-sidebar hover:bg-sidebar-accent transition-colors duration-150 ease-out">
-		{#if cover}
-			<div class="absolute inset-0 z-30 aspect-video bg-black/35"></div>
-			<enanched:img
-				src={cover}
-				alt={coverAlt}
-				class="relative z-20 aspect-video w-full object-cover brightness-60 grayscale dark:brightness-40"
-			/>
+	<Card.Root
+		class={`bg-sidebar hover:bg-sidebar-accent transition-colors duration-150 ease-out ${post.cover ? 'pt-0' : ''}`}
+	>
+		{#if post.cover}
+			<div class="bg-amber-500 aspect-video">
+				<enhanced:img
+					src={post.cover}
+					alt={post.coverAlt}
+					class="relative w-full h-full object-cover brightness-100 dark:brightness-80"
+				/>
+			</div>
 		{/if}
 		<Card.Header>
 			<Card.Title class="flex flex-col justify-between items-start">
 				<p class="text-xl font-semibold truncate mb-1">
-					{title}
+					{post.title}
 				</p>
 				<div class="flex items-center gap-1 -ml-0.5 text-muted-foreground text-xs">
 					<IconCalendar class="size-5" />
@@ -40,7 +40,7 @@
 			</Card.Title>
 
 			<Card.Description class="truncate text-accent-foreground mt-2">
-				{description}
+				{post.description}
 			</Card.Description>
 		</Card.Header>
 
