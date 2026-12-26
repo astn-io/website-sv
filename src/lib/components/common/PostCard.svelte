@@ -17,14 +17,14 @@
 	class="relative transform-gpu hover:-translate-y-1.5 hover:scale-101 transition-transform duration-150 ease-out"
 >
 	<Card.Root
-		class={`bg-sidebar hover:bg-sidebar-accent transition-colors duration-150 ease-out ${post.cover ? 'pt-0' : ''}`}
+		class={`group bg-sidebar hover:bg-sidebar-accent transition-colors duration-150 ease-out ${post.cover ? 'pt-0' : ''}`}
 	>
 		{#if post.cover}
-			<div class="bg-amber-500 aspect-video">
+			<div class="bg-amber-500 aspect-video overflow-hidden">
 				<enhanced:img
 					src={post.cover}
 					alt={post.coverAlt}
-					class="relative w-full h-full object-cover brightness-100 dark:brightness-80"
+					class="relative w-full h-full object-cover brightness-100 dark:brightness-80 group-hover:dark:brightness-100 motion-safe:group-hover:scale-104 transition-[filter, transform] duration-300 ease-in-out"
 				/>
 			</div>
 		{/if}
