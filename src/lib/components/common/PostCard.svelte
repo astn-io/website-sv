@@ -17,7 +17,7 @@
 	class="relative transform-gpu hover:-translate-y-1.5 hover:scale-101 transition-transform duration-150 ease-out"
 >
 	<Card.Root
-		class={`group bg-sidebar hover:bg-sidebar-accent transition-colors duration-150 ease-out ${post.cover ? 'pt-0' : ''}`}
+		class={`group h-full bg-sidebar hover:bg-sidebar-accent transition-colors duration-150 ease-out ${post.cover ? 'pt-0' : ''}`}
 	>
 		{#if post.cover}
 			<div class="bg-amber-500 aspect-video overflow-hidden">
@@ -44,7 +44,7 @@
 			</Card.Description>
 		</Card.Header>
 
-		<Card.Content class="flex justify-between">
+		<Card.Content class="flex justify-between mt-auto">
 			<Badge
 				variant="secondary"
 				class="bg-indigo-200 text-indigo-500 dark:bg-indigo-800 dark:text-indigo-200"
