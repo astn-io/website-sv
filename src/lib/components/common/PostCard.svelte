@@ -20,7 +20,7 @@
 		class={`group h-full bg-sidebar hover:bg-sidebar-accent transition-colors duration-150 ease-out ${post.cover ? 'pt-0' : ''}`}
 	>
 		{#if post.cover}
-			<div class="bg-amber-500 aspect-video overflow-hidden">
+			<div class="aspect-video overflow-hidden">
 				<enhanced:img
 					src={post.cover}
 					alt={post.coverAlt}
