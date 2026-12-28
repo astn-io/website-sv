@@ -5,4 +5,4 @@
 </script>
 
 <h1>{data.post!.title}</h1>
-<div>{@html data.post.body}</div>
+<div>{@html data.body}</div>
