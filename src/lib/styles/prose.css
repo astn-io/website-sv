@@ -1,0 +1,28 @@
+h2 {
+	font-size: var(--text-4xl);
+	font-weight: var(--font-weight-bold);
+}
+
+pre {
+	background-color: var(--color-sidebar);
+	padding-inline: 1rem;
+	border-radius: var(--radius-md);
+	margin-block: 0.5rem;
+}
+
+p code {
+	background-color: var(--color-sidebar);
+	padding-inline: 0.35rem;
+	padding-block: 0.05rem;
+	border-radius: var(--radius-xs);
+}
+
+blockquote {
+	background-color: var(--color-sidebar);
+	padding-block: 1rem;
+	padding-inline: 1rem;
+	border-radius: var(--radius-md);
+	font-style: italic;
+	color: var(--color-muted-foreground);
+	margin-block: 0.5rem;
+}

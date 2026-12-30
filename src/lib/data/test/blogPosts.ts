@@ -20,6 +20,6 @@ export const posts: BlogPost[] = [
 		publishedAt: '2026-12-17',
 		draft: false,
 		tags: ['sveltekit', 'framework', 'web', 'example'],
-		body: `## Intro\n\nSome **markdown** here.\n\n_Austin_ sure does love [markdown](https://example.com)`
+		body: `## Intro\n\nSome **markdown** here.\n\n_Austin_ sure does love [markdown](https://example.com)\n\n\`\`\`javascript\n\nconst x = 5;\n\n\`\`\`\n\nI sure love some \`code\`\n\nIn fact, I love it so much, \`I might just add some more\`\n\n\n\nIn fact, I love it so much, \`I might just add some more\`\n\n>>I also love blockquotes`
 	}
 ];
