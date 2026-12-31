@@ -15,6 +15,7 @@ export const posts: BlogPost[] = [
 	},
 	{
 		slug: 'making-a-blog-in-sveltekit',
+		category: 'Frameworks',
 		title: 'Making a Blog in Sveltekit',
 		description: 'This is my experience in creating a blog using the popular Sveltekit framework.',
 		publishedAt: '2026-12-17',
