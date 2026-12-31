@@ -1,13 +1,12 @@
 <script lang="ts">
 	import '#lib/styles/prose.css';
 	import type { PageProps } from './$types';
-	import Seperator from '#lib/components/ui/separator/separator.svelte';
 
 	let { data }: PageProps = $props();
 </script>
 
-<div class="w-full max-w-6xl">
-	<h1 class="text-6xl font-bold">{data.post!.title}</h1>
-	<Seperator class="my-5" />
-	<div>{@html data.body}</div>
+<!--eslint-disable svelte/no-at-html-tags-->
+<div class="w-full max-w-4xl">
+	<h1 class="text-6xl font-bold mb-20">{data.post!.title}</h1>
+	<div class="prose w-full">{@html data.body}</div>
 </div>
