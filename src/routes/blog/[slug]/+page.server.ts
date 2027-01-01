@@ -49,12 +49,12 @@ export const load: PageServerLoad = async ({ params }) => {
 		.use(rehypeNormalizeHeadings)
 		.use(rehypeSlug)
 		.use(rehypeAutolinkHeadings, {
-			behavior: 'append',
+			behavior: 'wrap',
 			content(node) {
 				return [
-					h('span.sr-only', 'Read the “', toString(node), '” section'),
+					h('span.text-foreground.hover:text-indigo-600.dark:hover:text-indigo-400.transition-colors.duration-150.ease-out', {title: `Read the “${toString(node)}” section`}, toString(node)),
 					h(
-						'span.icon.icon-link.inline-flex.align-middle.ml-2',
+						'span.icon.icon-link.inline-flex.align-middle.ml-2.relative.-top-[1px]',
 						{
 							ariaHidden: 'true'
 						},

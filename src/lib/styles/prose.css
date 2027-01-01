@@ -69,6 +69,25 @@
 	margin-block: 1.5rem 0.5rem;
 }
 
+.prose h1 > a,
+.prose h2 > a,
+.prose h3 > a,
+.prose h4 > a,
+.prose h5 > a,
+.prose h6 > a {
+	text-decoration: none;
+	text-decoration-line: none;
+}
+
+:root.dark .prose h1 > a:hover,
+:root.dark .prose h2 > a:hover,
+:root.dark .prose h3 > a:hover,
+:root.dark .prose h4 > a:hover,
+:root.dark .prose h5 > a:hover,
+:root.dark .prose h6 > a:hover {
+	text-decoration: none;
+}
+
 .prose p {
 	margin-block: 1.15em;
 }
