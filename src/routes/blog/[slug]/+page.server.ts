@@ -52,9 +52,13 @@ export const load: PageServerLoad = async ({ params }) => {
 			behavior: 'wrap',
 			content(node) {
 				return [
-					h('span.text-foreground.hover:text-indigo-600.dark:hover:text-indigo-400.transition-colors.duration-150.ease-out', {title: `Read the “${toString(node)}” section`}, toString(node)),
 					h(
-						'span.icon.icon-link.inline-flex.align-middle.ml-2.relative.-top-[1px]',
+						'span.text-foreground.transition-colors.duration-150.ease-out',
+						{ title: `Read the “${toString(node)}” section` },
+						toString(node)
+					),
+					h(
+						'span.icon.icon-link.inline-flex.align-middle.relative.-top-[1px].ml-2',
 						{
 							ariaHidden: 'true'
 						},

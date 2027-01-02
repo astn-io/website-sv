@@ -29,6 +29,36 @@
 	text-wrap: balance;
 }
 
+.prose h1:hover a,
+.prose h1 a span:not(.icon):hover,
+.prose h2:hover a,
+.prose h2 a span:not(.icon):hover,
+.prose h3:hover a,
+.prose h3 a span:not(.icon):hover,
+.prose h4:hover a,
+.prose h4 a span:not(.icon):hover,
+.prose h5:hover a,
+.prose h5 a span:not(.icon):hover,
+.prose h6:hover a,
+.prose h6 a span:not(.icon):hover {
+	color: var(--color-indigo-600);
+}
+
+:root.dark .prose h1:hover a,
+:root.dark .prose h1 a span:not(.icon):hover,
+:root.dark .prose h2:hover a,
+:root.dark .prose h2 a span:not(.icon):hover,
+:root.dark .prose h3:hover a,
+:root.dark .prose h3 a span:not(.icon):hover,
+:root.dark .prose h4:hover a,
+:root.dark .prose h4 a span:not(.icon):hover,
+:root.dark .prose h5:hover a,
+:root.dark .prose h5 a span:not(.icon):hover,
+:root.dark .prose h6:hover a,
+:root.dark .prose h6 a span:not(.icon):hover {
+	color: var(--color-indigo-400);
+}
+
 .prose h1 {
 	font-size: var(--text-4xl);
 	margin-block: 2.5rem 1rem;
